@@ -1,0 +1,69 @@
+
+*{
+  padding: 0;
+  margin:0;
+  box-sizing: border-box;
+}
+main
+{
+  font-family:calibri;
+  max-width: 36rem;
+  min-height: 30rem;
+  border: 2px solid rgb(0, 18, 22);
+  margin: 3rem auto;
+}
+div.header
+{
+  background-color: rgb(0,18,22);
+  padding: 0,4red 0,75rem;
+}
+div.header>h2
+{
+  margin: 0;
+  color: rgb(8, 238,235)
+}
+div.header>p
+{
+  color: white;
+}
+div.content{
+  padding: 1rem;
+  display: flex;
+}
+div.card{
+  width: 100%;
+  height: auto;
+}
+div.card{
+  width: 17.5rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid black;
+  color: rgb(47, 48, 50);
+  margin-right: 1rem;
+}
+div.content>p{
+  width: 50%;
+  color: rgb(47,48,50);
+  padding-top:1rem;
+}
+div.bottom-title{
+  margin-top: 1.2rem;
+}
+div.bottom-title>p{
+  display: inline;
+  background-color: rgb(0, 18, 22);
+  color: white;
+  padding: 0.3rem 0.5rem;
+  font-size:1.5rem;
+  padding-bottom:0;
+}
+ul.bottom{
+  list-style: none;
+  background-color: rgb(217, 235, 235);
+  padding:1rem;
+  color: rgb(47, 48, 50);
+}
+span.bold{
+  font-weight: 600;
+  color: black;
+}
